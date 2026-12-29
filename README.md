@@ -1,0 +1,2 @@
+# Uygulamali_Yapay_Zeka_ve_Veri_Bilimi
+Final_Projesi

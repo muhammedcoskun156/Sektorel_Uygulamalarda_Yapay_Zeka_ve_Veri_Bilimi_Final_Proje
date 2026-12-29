@@ -1,6 +1,6 @@
 ![Kestira Bakım](logo/kestira_logo_yatay.png)
 
-Kestira Bakım, fabrikalardaki makinelerin hangi parçasının 48 saat içinde bozulabileceğini tahmin eden ve bakım zamanı öneren bir web panelidir. Küçük ve orta ölçekli fabrikalar için tasarlandı.
+Kestira Bakım, fabrikalardaki makinelerin hangi parçasının 48 saat içinde bozulabileceğini tahmin eden ve bakım zamanı öneren bir web uygulamasıdır. Küçük ve orta ölçekli fabrikalar için tasarlandı.
 
 SSD 3273 Sektörel Uygulamalarla Yapay Zekâ ve Veri Bilimi dersi final projesi.
 Hazırlayanlar: Helin Aydın, Muhammed Coşkun
